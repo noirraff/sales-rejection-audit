@@ -1,0 +1,8 @@
+record_id,date,sku,category,reject_qty,unit_cost_rm,reason,total_loss_rm
+REC001,2026-11-01,SKU-101,Packaging,12,4.5,Damaged,54.0
+REC002,2026-11-02,SKU-102,Raw Material,5,12.0,Expired,60.0
+REC003,2026-11-03,SKU-103,Packaging,8,4.5,Damaged,36.0
+REC005,Unknown,SKU-105,Raw Material,15,12.0,Quality Fail,180.0
+REC008,2026-11-07,SKU-107,Unknown,7,18.0,Quality Fail,126.0
+REC009,2026-11-08,SKU-108,Logistics,20,25.0,Late Delivery,500.0
+REC010,2026-11-09,SKU-109,Packaging,4,4.5,Missing Label,18.0
